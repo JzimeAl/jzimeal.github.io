@@ -1,4 +1,4 @@
-import{a as e,i as t,n,r,t as i}from"./index-2TJAwmJK.js";var a=16,o=3,s=.0025,c=Math.PI/2-.01,l=10,u=1,d=new Set([`KeyW`,`KeyA`,`KeyS`,`KeyD`,`KeyQ`,`KeyE`,`ShiftLeft`,`ShiftRight`]),f=!1;function p(e){return f||!r()?f:(f=!0,m=new b(e),m.start(),!0)}var m=null;function h(){m?.stop(),m=null,f=!1}function g(e,t,n){return Math.min(Math.max(e,t),n)}function _(e){return(e%i+i)%i}function v(e){return e instanceof HTMLElement?e.tagName===`INPUT`||e.tagName===`TEXTAREA`||e.isContentEditable:!1}var y=`
+import{a as e,i as t,n,r,t as i}from"./index-CoCue9uu.js";var a=16,o=3,s=.0025,c=Math.PI/2-.01,l=10,u=1,d=new Set([`KeyW`,`KeyA`,`KeyS`,`KeyD`,`KeyQ`,`KeyE`,`ShiftLeft`,`ShiftRight`]),f=!1;function p(e){return f||!r()?f:(f=!0,m=new b(e),m.start(),!0)}var m=null;function h(){m?.stop(),m=null,f=!1}function g(e,t,n){return Math.min(Math.max(e,t),n)}function _(e){return(e%i+i)%i}function v(e){return e instanceof HTMLElement?e.tagName===`INPUT`||e.tagName===`TEXTAREA`||e.isContentEditable:!1}var y=`
 .explorar-hud {
   position: fixed;
   top: 12px;
