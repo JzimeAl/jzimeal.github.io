@@ -31,3 +31,8 @@ seu `License.txt` original; o resumo dos créditos está em `CREDITOS.md`, na ra
 ## chines/ (15/12/2026)
 - `Casa_Chinesa_Nv1..3.glb` e `Deposito_Chines_Nv1..3.glb`: feitos pelo Jaime no Blender (pasta
   "gemini test/assets-blender/construcoes"). Base em Y = 0, frente em +Z. Pacotes .json por `npm run empacotar:modelos`.
+- 15/12 (MOD.1, jaime com Claude): fortaleza chinesa do Jaime (mesma pasta "gemini test/assets-blender"):
+  `Muralha_Chinesa_Segmento`, `Muralha_Chinesa_Canto_L`, `Muralha_Chinesa_Canto`, `Portao_Chines_Torre`,
+  `Torre_Balesta_Chinesa` e `Torre_Arcana_Chinesa`, cada uma com `_Danificado` e `_Destruido`, mais
+  `Destrocos_Estrutura.glb` e `Ruina_Escombros.glb` (efeito de destruição). Grade de 2 × 2 m, ronda em
+  y = 2,2 m, frente (fora) em +Z: entram em escala 1:1 (src/render/fortress-models.ts).
