@@ -22,3 +22,8 @@ seu `License.txt` original; o resumo dos créditos está em `CREDITOS.md`, na ra
 - Nomes descritivos e em minúsculas, sem espaços.
 - Se um modelo faltar, a renderização usa uma forma simples e avisa no console.
 - Otimizar para a qualidade "Baixa" rodar em celular médio.
+
+## sabios/ (15/12/2026)
+- `Sabio_Chines_Jovem.glb` e `Sabio_Chines_Vermelho.glb`: feitos pelo Jaime com o gerador de personagens
+  (pasta "gemini test"), modificando os heróis KayKit Adventurers (CC0, Kay Lousberg). Mesmo esqueleto
+  Rig_Medium, então usam as animações do KayKit. Pacotes .json gerados por `npm run empacotar:modelos`.
