@@ -8,7 +8,7 @@ seu `License.txt` original; o resumo dos créditos está em `CREDITOS.md`, na ra
 - `graveyard/` — **Graveyard Kit (5.0)**, de **Kenney** (www.kenney.nl), **CC0**.
   Kit de cemitério em **GLB**: lápides, cruzes, criptas, cercas, muros, pilares,
   lanternas, velas, caixões, abóboras, pinheiros, pedras, troncos, além dos
-  personagens (`character-ghost.glb`, `character-keeper.glb`,
+  personagens (`character-ghost.glb`,
   `character-skeleton.glb`, `character-vampire.glb`, `character-zombie.glb`).
   Todos os modelos compartilham a textura `graveyard/Textures/colormap.png`.
 - `survive/` — **Survival Pack**, de **Quaternius** (@Quaternius), **CC0**.
