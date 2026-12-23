@@ -1,20 +1,9 @@
 # public/models — Modelos 3D
 
-Arquivos de modelo 3D usados pela camada de renderização. Cada pacote mantém o
-seu `License.txt` original; o resumo dos créditos está em `CREDITOS.md`, na raiz.
+Arquivos de modelo 3D usados pela camada de renderização. Desde 22/12/2026 (lote 10) não há mais pacotes
+baixados aqui; o que ainda tem base de fora (corpo e parte das animações dos heróis) está em `CREDITOS.md`, na raiz.
 
-## Subpastas
-
-- `graveyard/` — **Graveyard Kit (5.0)**, de **Kenney** (www.kenney.nl), **CC0**.
-  Kit de cemitério em **GLB**: lápides, cruzes, criptas, cercas, muros, pilares,
-  lanternas, velas, caixões, abóboras, pinheiros, pedras, troncos, além dos
-  personagens (`character-ghost.glb`,
-  `character-skeleton.glb`, `character-vampire.glb`, `character-zombie.glb`).
-  Todos os modelos compartilham a textura `graveyard/Textures/colormap.png`.
-- `survive/` — **Survival Pack**, de **Quaternius** (@Quaternius), **CC0**.
-  Pacote em **glTF** com árvores, pinheiros, pedras, troncos e caixas, e
-  construções em níveis/eras (casas, fazendas, mercados, portos, templos,
-  torres, muralhas, quartéis, armazéns, moinhos e maravilhas).
+- `cenario/`: árvores, pedras, paredões e ruínas da Baía (`modelos/scripts/build_cenario_baia.py`).
 
 ## Regras
 
@@ -25,7 +14,6 @@ seu `License.txt` original; o resumo dos créditos está em `CREDITOS.md`, na ra
 
 ## personagens/ (21/12/2026)
 - `Homem_1.glb` e `Mulher_1.glb`: os heróis do jogo, com as 24 animações dentro (`modelos/scripts/lutadores`).
-- `NPC_Cidadao_Comum.glb` (servo) e `NPC_Soldado_Simples.glb` (vigia): usam as animações do KayKit (`kaykit/`).
 
 ## chines/ (15/12/2026)
 - `Casa_Chinesa_Nv1..3.glb` e `Deposito_Chines_Nv1..3.glb`: feitos pelo Jaime no Blender (pasta
