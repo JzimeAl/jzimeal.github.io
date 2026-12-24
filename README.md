@@ -1,4 +1,4 @@
-# Névoa das Almas 2
+# Projeto NVDS
 
 Jogo 3D de sobrevivência e defesa no navegador. Jogue em https://jzimeai.github.io
 
